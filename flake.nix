@@ -15,8 +15,8 @@
     flake-utils.lib.eachDefaultSystem (system: let
       pkgs = nixpkgs.legacyPackages.${system};
       pname = "PdbAnalysis";
-      dotnet-sdk = pkgs.dotnetCorePackages.sdk_10_0;
-      dotnet-runtime = pkgs.dotnetCorePackages.runtime_10_0;
+      dotnet-sdk = pkgs.dotnetCorePackages.sdk_11_0;
+      dotnet-runtime = pkgs.dotnetCorePackages.runtime_11_0;
       version = "0.1";
       dotnetTool = dllOverride: toolName: toolVersion: hash:
         pkgs.stdenvNoCC.mkDerivation rec {
